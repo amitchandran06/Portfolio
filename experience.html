@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=4.0">
+    <link rel="stylesheet" href="style.css?v=4.1">
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -79,6 +79,32 @@
                 <div class="mono mono-accent">B</div>
                 <h2>Academic &amp; Extracurricular Experience</h2>
             </div>
+            <div style="display: grid; gap: 24px;">
+            <article class="role-card">
+                <div class="role-top">
+                    <img src="images_general/UCL_Logo_Landscape_2C_DarkPurple_RGB.png" alt="UCL" style="height: 28px; width: auto;">
+                    <span class="mono">June 2026 – Present</span>
+                </div>
+                <div class="role-head">
+                    <h3>Co-Founder &amp; Hardware, Firmware and Software Lead</h3>
+                    <div class="org">UCL Quadruped Robotics Group</div>
+                    <p>I co-founded a student robotics research group at UCL to build a quadruped robot, Chivo, from scratch, owning the full stack from the actuators and motor drivers up to the control software and future reinforcement-learning policies. The group is now an official student initiative endorsed by the department.</p>
+                </div>
+                <div class="role-points">
+                        <div><span>01</span><div>Set up the group as an official departmental student initiative and run its project management, design reviews and sponsor outreach.</div></div>
+                        <div><span>02</span><div>Designed and tested a custom brushless (FOC) motor driver at over <strong>70%</strong> lower cost than commercial controllers; a second-generation driver is designed and awaiting fabrication.</div></div>
+                        <div><span>03</span><div>Designed a custom hub that merges <strong>4 CAN buses</strong> for the robot's 12 joints, where no standard off-the-shelf solution exists.</div></div>
+                        <div><span>04</span><div>Co-developed a ROS 2 framework to bench test a full leg, allowing wireless control of gait patterns.</div></div>
+                </div>
+                <div class="role-skills">
+                    <div class="mono">Skills used</div>
+                    <div class="tags"><span class="tag">PCB Design</span><span class="tag">C++</span><span class="tag">ROS 2</span></div>
+                </div>
+                <div class="role-initiative">
+                    <div class="mono mono-accent">Project page</div>
+                    <p><a href="projects/chivo-quadruped.html">Read the Chivo Quadruped Robot case study →</a></p>
+                </div>
+            </article>
             <article class="role-card">
                 <div class="role-top">
                     <img src="images_general/UCL_Logo_Landscape_2C_DarkPurple_RGB.png" alt="UCL" style="height: 28px; width: auto;">
@@ -100,6 +126,7 @@
                     <div class="tags"><span class="tag">Python</span><span class="tag">MATLAB</span><span class="tag">Simulink</span></div>
                 </div>
             </article>
+            </div>
             <div class="doc-spacer" aria-hidden="true"></div>
         </div>
     </main>

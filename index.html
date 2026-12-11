@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=4.0">
+    <link rel="stylesheet" href="style.css?v=4.9">
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -18,10 +18,11 @@
             <a class="nav-brand" href="#top">AMIT CHANDRAN / PORTFOLIO</a>
             <nav class="nav-links" aria-label="Main">
                 <a href="#about">01 About</a>
-                <a href="#experience">02 Experience</a>
-                <a href="#work">03 Work</a>
-                <a href="#skills">04 Skills</a>
-                <a href="#contact">05 Contact</a>
+                <a href="#chivo">02 Chivo</a>
+                <a href="#experience">03 Experience</a>
+                <a href="#work">04 Work</a>
+                <a href="#skills">05 Skills</a>
+                <a href="#contact">06 Contact</a>
             </nav>
             <a class="nav-cv" href="https://amitchandran06.github.io/Resumes/AmitChandran_MainResume.pdf" target="_blank" rel="noopener">View CV ↗</a>
         </div>
@@ -46,13 +47,37 @@
                             </div>
                         </div>
                         <div class="hero-photo">
-                            <img src="images_general/prfpPhoto.jpeg" alt="Amit Chandran">
+                            <img src="images_general/profile-lab.jpg" alt="Amit Chandran">
                         </div>
                     </div>
                     <div class="title-block">
                         <div><div class="mono">Discipline</div><div class="val">Robotics · Embedded · Controls</div></div>
                         <div><div class="mono">Education</div><div class="val">MEng Mech Eng, UCL · First Class</div></div>
                         <div><div class="mono">Industry</div><div class="val">Leonardo UK · 2025 &amp; 2026</div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="chivo" class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 class="section-title">Co-Founder · UCL Quadruped Robotics Group</h2>
+                    <a class="mono mono-accent" href="projects/chivo-quadruped.html">Click for full details →</a>
+                </div>
+                <div class="chivo-feature">
+                    <a class="qrg-lockup" href="projects/chivo-quadruped.html"><img src="images_chivo/qrg-logo-horizontal.png" alt="UCL Quadruped Robotics Group, UCL Mechanical Engineering"></a>
+                    <div class="chivo-feature-body">
+                        <div class="chivo-feature-text">
+                            <div class="sheet-head"><span class="mono mono-accent">Co-founder · Hardware Lead · Control Engineer</span><span class="mono">2026 – Ongoing</span></div>
+                            <div class="chivo-feature-copy">
+                                <p class="lead">The UCL Quadruped Robotics Group (QRG) is a new student-led research group, of which I am a co-founder of. We are building Chivo: a 12-DoF quadruped robot, with the primary goal of providing unmatched stability on uneven terrain. We are developing the entire robot stack, from actuators to custom PCBs, and eventually custom control policies.</p>
+                                <p class="muted">So far, we have designed and tested one of Chivo's legs. This includes custom gait patterns, driven by our own in-house motor drivers and control algorithms..</p>
+                                <div class="btn-row chivo-cta"><a class="btn btn-solid" href="projects/chivo-quadruped.html">Explore the QRG &amp; My Roles →</a></div>
+                            </div>
+                            <div class="row"><div class="mono">Skills used</div><div class="tags"><span class="tag">PCB Design</span><span class="tag">C++</span><span class="tag">STM32</span><span class="tag">CAN</span><span class="tag">ROS 2</span></div></div>
+                        </div>
+                        <a class="chivo-feature-photo" href="projects/chivo-quadruped.html"><img src="images_chivo/chivo-bench-standing.jpg" alt="Testing Chivo's first leg from the control GUI" loading="lazy"><span class="photo-cta mono">View full page →</span></a>
                     </div>
                 </div>
             </div>
@@ -158,12 +183,13 @@
             <div class="wrap">
                 <div class="section-head">
                     <h2 class="section-title">Skills &amp; Tools</h2>
-                    <span class="mono">Sheet 04</span>
+                    <span class="mono">Sheet 05</span>
                 </div>
-                <div class="skills-grid">
-                    <div><div class="mono">Programming Languages</div><div class="tags"><span class="tag">MATLAB</span><span class="tag">C++</span><span class="tag">Python</span></div></div>
-                    <div><div class="mono">Software &amp; Tools</div><div class="tags"><span class="tag">Simulink</span><span class="tag">Fusion 360</span><span class="tag">EasyEDA</span><span class="tag">Git</span><span class="tag">Azure DevOps</span></div></div>
-                    <div><div class="mono">Manufacturing &amp; Hardware</div><div class="tags"><span class="tag">PCB Assembly</span><span class="tag">3D Printing</span><span class="tag">Workshop Tools</span></div></div>
+                <div class="skills-grid" style="grid-template-columns: repeat(4, minmax(0, 1fr));">
+                    <div><div class="mono">Programming Languages</div><div class="tags"><span class="tag">MATLAB</span><span class="tag">C++</span><span class="tag">C</span><span class="tag">Python</span></div></div>
+                    <div><div class="mono">Software &amp; Tools</div><div class="tags"><span class="tag">Simulink</span><span class="tag">ROS 2</span><span class="tag">Fusion 360</span><span class="tag">EasyEDA</span><span class="tag">PlatformIO</span><span class="tag">Git</span><span class="tag">Azure DevOps</span></div></div>
+                    <div><div class="mono">Embedded &amp; Robotics</div><div class="tags"><span class="tag">STM32</span><span class="tag">ESP32</span><span class="tag">FOC Motor Control</span><span class="tag">CAN Bus</span><span class="tag">BLE</span></div></div>
+                    <div><div class="mono">Manufacturing &amp; Hardware</div><div class="tags"><span class="tag">PCB Design</span><span class="tag">PCB Assembly</span><span class="tag">SMD Rework</span><span class="tag">Oscilloscope Debugging</span><span class="tag">3D Printing</span><span class="tag">Laser Cutting</span><span class="tag">Workshop Tools</span></div></div>
                 </div>
             </div>
         </section>
@@ -172,7 +198,7 @@
             <div class="wrap">
                 <div class="contact">
                     <div class="contact-text">
-                        <div class="mono" style="color: var(--accent-on-dark); margin-bottom: 20px;">Sheet 05 · Contact</div>
+                        <div class="mono" style="color: var(--accent-on-dark); margin-bottom: 20px;">Sheet 06 · Contact</div>
                         <h2>Get in touch</h2>
                         <p>I'm currently seeking summer internships and placements in robotics, embedded systems, and control engineering. Feel free to reach out!</p>
                     </div>
@@ -190,7 +216,7 @@
     <footer class="wrap">
         <div class="footer mono footer-rule">
             <span>© 2026 Amit Chandran</span>
-            <span>Rev. 4.0 · Last edited 22/10/26</span>
+            <span>Rev. 4.1 · Last edited 11/12/26</span>
         </div>
     </footer>
 </body>
