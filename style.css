@@ -179,29 +179,56 @@ strong { color: var(--ink); font-weight: 600; }
 
 .hero { display: grid; grid-template-columns: 1.5fr 1fr; }
 .hero-text {
-  padding: 64px 48px 48px;
+  padding: 44px 40px 32px;
   display: flex; flex-direction: column; justify-content: flex-end;
 }
 .hero-name {
-  font-size: 80px; line-height: .95; font-weight: 600; letter-spacing: -.04em;
+  font-size: 68px; line-height: .95; font-weight: 600; letter-spacing: -.04em;
 }
 .hero-role {
-  margin-top: 20px; font-size: 26px; line-height: 1.25; letter-spacing: -.015em;
+  margin-top: 14px; font-size: 24px; line-height: 1.25; letter-spacing: -.015em;
   color: var(--muted); max-width: 620px;
 }
 .hero-about {
-  margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--line); max-width: 680px;
+  margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); max-width: 680px;
 }
-.hero-about .lead { font-size: 18px; line-height: 1.55; font-weight: 500; margin-bottom: 14px; }
-.hero-text .btn-row { margin-top: 32px; }
+.hero-about .lead { font-size: 17px; line-height: 1.5; font-weight: 500; }
+.hero-text .btn-row { margin-top: 22px; }
 .hero-photo {
-  position: relative; overflow: hidden; min-height: 520px;
+  position: relative; overflow: hidden; min-height: 440px;
   border-left: 1px solid var(--ink);
 }
 .hero-photo img {
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover; object-position: 50% 40%;
 }
+
+/* Skillset at a glance strip (in hero text column, mirrors About page list) */
+.skills-strip { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); max-width: 680px; }
+.skills-strip-head {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+  margin-bottom: 10px;
+}
+.skills-strip-head h2 { font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
+.skills-strip-head a { font-size: 15px; font-weight: 500; color: var(--accent); white-space: nowrap; }
+.skills-strip-head a:hover { text-decoration: underline; }
+.skills-strip-list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr;
+  border: 1px solid var(--ink); background: var(--card);
+}
+.skills-strip-list li {
+  display: grid; grid-template-columns: 44px 1fr;
+  font-size: 14px; line-height: 1.35; color: var(--ink);
+}
+.skills-strip-list li:nth-child(even) { border-left: 1px solid var(--line); }
+.skills-strip-list li:nth-child(n+3) { border-top: 1px solid var(--line); }
+.skills-strip-list span {
+  display: flex; align-items: center; justify-content: center;
+  border-right: 1px solid var(--line);
+  font-family: var(--font-mono); font-size: 13px; color: var(--accent);
+}
+.skills-strip-list li > div { display: flex; align-items: center; padding: 8px 12px; }
 
 .section { padding: 96px 0 0; }
 .section-head {
@@ -375,7 +402,7 @@ strong { color: var(--ink); font-weight: 600; }
 /* Project case-study pages */
 .case-strip {
   display: flex; justify-content: space-between; gap: 16px;
-  padding: 14px 20px; border-bottom: 1px solid var(--line);
+  margin-bottom: 12px;
 }
 .case-title { font-size: 72px; line-height: 1; font-weight: 600; letter-spacing: -.035em; }
 .case-lead { margin: 24px 0 32px; font-size: 20px; line-height: 1.5; color: var(--muted); max-width: 860px; }
@@ -581,7 +608,18 @@ a.qrg-lockup:hover { background: #fff; }
 
 @media (max-width: 860px) {
   :root { --gutter: 16px; }
-  .nav-links { display: none; }
+  /* Mobile: section links become a swipeable second row of the sticky nav */
+  html { scroll-padding-top: calc(var(--nav-h) + 44px + 16px); }
+  .nav-in { flex-wrap: wrap; height: auto; gap: 0 12px; }
+  .nav-brand { height: var(--nav-h); display: inline-flex; align-items: center; }
+  .nav-links {
+    order: 3; flex: 0 0 calc(100% + 2 * var(--gutter)); margin: 0 calc(-1 * var(--gutter));
+    overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    border-top: 1px solid rgba(255, 255, 255, .14);
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { height: 44px; padding: 0 14px; white-space: nowrap; font-size: 12px; flex: 0 0 auto; }
+  .nav-links a:first-child { border-left: 0; }
   .nav-brand { font-size: 12px; }
 
   .hero, .title-block, .exp-grid, .sheet-grid, .sheet-feature,
@@ -594,6 +632,10 @@ a.qrg-lockup:hover { background: #fff; }
 
   .title-block > div + div,
   .skills-grid > div + div { border-left: 0; border-top: 1px solid var(--line); }
+
+  .skills-strip-list { grid-template-columns: 1fr; grid-auto-rows: auto; }
+  .skills-strip-list li:nth-child(even) { border-left: 0; }
+  .skills-strip-list li + li { border-top: 1px solid var(--line); }
 
   .sheet-feature .stage { border-right: 0; border-bottom: 1px solid var(--line); min-height: 220px; }
   .contact-links { border-left: 0; }
