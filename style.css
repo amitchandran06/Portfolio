@@ -402,7 +402,7 @@ strong { color: var(--ink); font-weight: 600; }
 /* Project case-study pages */
 .case-strip {
   display: flex; justify-content: space-between; gap: 16px;
-  margin-bottom: 12px;
+  margin-bottom: 12px; padding: 12px 40px 0;
 }
 .case-title { font-size: 72px; line-height: 1; font-weight: 600; letter-spacing: -.035em; }
 .case-lead { margin: 24px 0 32px; font-size: 20px; line-height: 1.5; color: var(--muted); max-width: 860px; }
@@ -575,7 +575,7 @@ a.qrg-lockup:hover { background: #fff; }
 .feature-media figcaption { padding: 10px 14px; font-size: 11px; color: var(--muted); border-top: 1px solid var(--line); background: var(--card); }
 @media (max-width: 1100px) { .role-grid { grid-template-columns: 1fr; } .skills-grid[style] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
 @media (max-width: 860px) {
-  .doc.doc-wide { grid-template-columns: 1fr; }
+  .doc.doc-wide { grid-template-columns: minmax(0, 1fr); }
   .skills-grid[style] { grid-template-columns: 1fr !important; }
   .feature, .feature.flip { grid-template-columns: 1fr; }
   .feature-media, .feature.flip .feature-media { order: -1; border: 0; border-bottom: 1px solid var(--ink); }
@@ -645,10 +645,12 @@ a.qrg-lockup:hover { background: #fff; }
   .section-title { font-size: 28px; }
 
   .page-head { padding: 36px 20px 28px; }
+  .case-strip { padding: 12px 20px 0; }
   .page-title { font-size: 40px; }
   .case-title { font-size: 44px; }
   .about-head img { border-left: 0; border-top: 1px solid var(--ink); }
-  .doc { margin-top: 48px; gap: 16px; }
+  .doc { margin-top: 48px; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+  .doc > * { min-width: 0; }
   .toc { display: none; }
   .side-label { position: static; }
   .case-hero { height: 300px; }
