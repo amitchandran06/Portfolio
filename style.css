@@ -674,6 +674,11 @@ a.qrg-lockup:hover { background: #fff; }
   .cta-band { padding: 28px 20px; }
 }
 
+/* Phones: scale the whole page down slightly so it feels less zoomed in */
+@media (max-width: 600px) {
+  body { zoom: .85; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
